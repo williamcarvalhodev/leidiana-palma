@@ -1,0 +1,158 @@
+/* Local Fonts */
+@font-face {
+    font-family: "Inter";
+    src: url("../fonts/inter/inter-latin-400-normal.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("../fonts/inter/inter-latin-700-normal.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Playfair Display";
+    src: url("../fonts/playfair-display/playfair-display-latin-400-normal.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Playfair Display";
+    src: url("../fonts/playfair-display/playfair-display-latin-400-italic.woff2") format("woff2");
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+/* Design Variables */
+:root {
+    /* Brand Colours */
+    --color-primary: #263B3A;
+    --color-secondary: #E9E3D9;
+    --color-accent: #C58A70;
+    --color-background: #FAF9F6;
+    --color-grey: #8A8A8A;
+
+    /* Accessible Colours */
+    --color-text: #263B3A;
+    --color-text-muted: #565F5C;
+    --color-accent-dark: #93492E;
+    --color-white: #FFFFFF;
+    --color-border: #B7AA9C;
+
+    /* Typography */
+    --font-heading: "Playfair Display", Georgia, serif;
+    --font-body: "Inter", Arial, sans-serif;
+
+    /* Layout */
+    --container-width: 1400px;
+    --container-padding: 40px;
+
+    /* Spacing */
+    --section-spacing: clamp(50px, 7vw, 100px);
+
+    /* Transitions */
+    --transition: 250ms ease;
+}
+
+/* Global Reset */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--color-text);
+    background-color: var(--color-background);
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+    font-weight: 400;
+    line-height: 1.15;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* Accessibility */
+:focus-visible {
+    outline: 3px solid var(--color-accent-dark);
+    outline-offset: 4px;
+}
+
+/* Global Container */
+.container {
+    width: 100%;
+    max-width: var(--container-width);
+    padding-inline: var(--container-padding);
+    margin-inline: auto;
+}
+
+/* Responsive Layout */
+@media (max-width: 1024px) {
+    :root {
+        --container-padding: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    :root {
+        --container-padding: 20px;
+    }
+}
+
+@media (max-width: 460px) {
+    :root {
+        --container-padding: 16px;
+    }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
