@@ -1,0 +1,21 @@
+cat > .gitignore <<'EOF'
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+__pycache__/
+
+# Editor settings
+.vscode/
+.idea/
+EOF
