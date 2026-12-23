@@ -400,6 +400,65 @@ button {
     color: var(--color-white);
 }
 
+/* Marketing Results */
+
+.marketing-results {
+    background-color: var(--color-secondary);
+    padding-block: 35px;
+}
+
+/* Results Grid */
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Result Item */
+.result-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 5px 20px;
+    gap: 6px;
+}
+
+/* Vertical Dividers */
+.result-item+.result-item {
+    border-left: 1px solid rgba(38, 59, 58, 0.25);
+}
+
+/* Result Value */
+.result-value {
+    font-family: var(--font-heading);
+    font-size: clamp(38px, 4vw, 60px);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.035em;
+    color: var(--color-primary);
+}
+
+/* Result Label */
+.result-label {
+    font-size: clamp(14px, 1.2vw, 18px);
+    line-height: 1.5;
+    color: var(--color-primary);
+}
+
+/* Result Company */
+.result-company {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-primary);
+}
+
 
 /* Responsive Layout */
 @media (max-width: 1280px) {
@@ -509,7 +568,7 @@ button {
         font-size: 11px;
     }
 
-     /* Hero Description */
+    /* Hero Description */
     .hero-description {
         max-width: 380px;
         font-size: 13px;
@@ -520,7 +579,7 @@ button {
         padding: 8px 15px;
         font-size: 12px;
     }
-   
+
 
 }
 
@@ -656,6 +715,31 @@ button {
                 rgba(240, 233, 224, 0.65) 40%,
                 rgba(240, 233, 224, 0) 100%);
     }
+
+    /* Marketing Results */
+    .marketing-results {
+        padding-block: 25px;
+    }
+
+    .results-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .result-item {
+        padding: 20px 12px;
+    }
+
+    .result-item:nth-child(odd) {
+        border-left: 0;
+    }
+
+    .result-item:nth-child(n+3) {
+        border-top: 1px solid rgba(38, 59, 58, 0.25);
+    }
+
+    .result-value {
+        font-size: clamp(36px, 6vw, 50px);
+    }
 }
 
 @media (max-width: 460px) {
@@ -706,10 +790,32 @@ button {
         font-size: 14px;
     }
 
-     /* Hero Buttons */
+    /* Hero Buttons */
     .hero-btn {
         padding: 7px 16px;
         font-size: 14px;
+    }
+
+    /* Marketing Results */
+    .marketing-results {
+        padding-block: 20px;
+    }
+
+    .result-item {
+        padding: 20px 8px;
+    }
+
+    .result-value {
+        font-size: clamp(30px, 9vw, 40px);
+    }
+
+    .result-label {
+        font-size: 13px;
+    }
+
+    .result-company {
+        font-size: 10px;
+        letter-spacing: 0.05em;
     }
 
 }
