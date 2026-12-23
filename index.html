@@ -17,13 +17,13 @@
     <meta name="theme-color" content="#263B3A">
 
     <!-- Favicon -->
-    <link rel="icon" type="image/png"
-        href="images/logos/leidiana-palma-logo-icon.png">
+    <link rel="icon" type="image/png" href="images/logos/leidiana-palma-logo-icon.png">
 
     <!-- Stylesheet -->
     <link rel="stylesheet" href="css/style.css">
 
 </head>
+
 <body>
 
     <!-- Accessibility -->
@@ -37,20 +37,12 @@
 
             <!-- Logo -->
             <a href="index.html" class="site-logo">
-                <img
-                    src="images/logos/leidiana-palma-logo-light-2.png"
-                    alt="Leidiana Palma"
-                    width="2000"
-                    height="800">
+                <img src="images/logos/leidiana-palma-logo-light-2.png" alt="Leidiana Palma" width="2000" height="800">
 
             </a>
 
             <!-- Mobile Menu Button -->
-            <button
-                class="mobile-menu-toggle"
-                type="button"
-                aria-label="Open navigation menu"
-                aria-expanded="false"
+            <button class="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
                 aria-controls="main-navigation">
                 <span></span>
                 <span></span>
@@ -59,10 +51,7 @@
             </button>
 
             <!-- Navigation -->
-            <nav
-                class="main-navigation"
-                id="main-navigation"
-                aria-label="Main navigation">
+            <nav class="main-navigation" id="main-navigation" aria-label="Main navigation">
 
                 <ul class="navigation-links">
                     <li>
@@ -89,21 +78,9 @@
 
                     <!-- Language Selector -->
                     <div class="language-selector">
-                        <a href="index.html"
-                            lang="en"
-                            aria-current="true">EN</a>
+                        <a href="index.html" lang="en" aria-current="true">EN</a>
                         <span aria-hidden="true">/</span>
-                        <a href="pt/index.html"
-                            lang="pt-BR">PT</a>
-                    </div>
-
-                    <!-- CV Download -->
-                    <a
-                        class="header-cta"
-                        href="assets/leidiana-palma-cv.pdf"
-                        download>
-                        Download CV
-                    </a>
+                        <a href="pt/index.html" lang="pt-BR">PT</a>
                 </div>
             </nav>
         </div>
@@ -112,10 +89,52 @@
     <!-- Main Content -->
     <main id="main-content" tabindex="-1">
 
+        <!-- Hero Section -->
+        <section class="hero-section" aria-labelledby="hero-title">
+            <div class="container hero-container">
+                <div class="hero-content">
+
+                    <!-- Hero Heading -->
+                    <h1 id="hero-title">
+                        Turning Marketing
+                        Insights into
+                        <em>Meaningful Results.</em>
+                    </h1>
+
+                    <!-- Hero Description -->
+                    <p class="hero-description">
+                        Digital Marketing Specialist ·
+                        CRM &amp; Email Marketing ·
+                        Content Strategy
+                    </p>
+
+                    <!-- Hero Actions -->
+                    <div class="hero-actions">
+                        <a href="#selected-work" class="hero-btn hero-btn-primary">
+                            Explore my work
+                            <span aria-hidden="true">→</span>
+                        </a>
+
+                        <a href="assets/leidiana-palma-cv.pdf" class="hero-btn hero-btn-secondary" download>
+                            Download CV
+                            <span aria-hidden="true">↓</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Photography -->
+            <picture class="hero-image">
+                <source media="(max-width: 768px)" srcset="images/hero/hero-768.webp">
+                <img src="images/hero/hero.webp" alt="" width="1440" height="960" fetchpriority="high" decoding="async">
+            </picture>
+        </section>
+
     </main>
 
     <!-- JavaScript -->
     <script src="js/script/script.js" defer></script>
 
 </body>
+
 </html>
