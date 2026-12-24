@@ -736,6 +736,105 @@ button {
     color: var(--color-white);
 }
 
+/* Footer */
+.site-footer {
+    background-color: var(--color-background);
+    color: var(--color-primary);
+    padding-top: clamp(50px, 5vw, 80px);
+}
+
+/* Footer Grid */
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 0.75fr 1fr;
+    gap: 50px;
+    padding-bottom: 50px;
+}
+
+/* Footer Brand */
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Footer Logo */
+.footer-logo {
+    display: block;
+    width: 400px;
+    max-width: 100%;
+    margin-bottom: 15px;
+}
+
+.footer-logo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Footer Tagline */
+.footer-tagline {
+    max-width: 330px;
+    font-family: var(--font-heading);
+    font-size: 22px;
+    font-style: italic;
+    line-height: 1.45;
+    color: var(--color-accent-dark);
+}
+
+/* Footer Headings */
+.footer-navigation h2,
+.footer-contact h2 {
+    font-family: var(--font-heading);
+    font-size: 26px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+/* Footer Lists */
+.footer-navigation ul,
+.footer-contact ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    list-style: none;
+    font-size: 15px;
+}
+
+/* Footer Links */
+.footer-navigation a,
+.footer-contact a,
+.footer-bottom a {
+    transition: color var(--transition);
+}
+
+.footer-navigation a:hover,
+.footer-contact a:hover,
+.footer-bottom a:hover {
+    color: var(--color-accent-dark);
+}
+
+.footer-contact a {
+    overflow-wrap: anywhere;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-block: 25px;
+    border-top: 1px solid var(--color-border);
+    font-size: 12px;
+}
+
+/* Developer Credit */
+.footer-bottom p a {
+    font-weight: 700;
+}
+
 /* Responsive Layout */
 @media (max-width: 1280px) {
 
@@ -893,6 +992,19 @@ button {
 
     .expertise-item-heading h3 {
         font-size: 24px;
+    }
+
+    /* Footer */
+    .footer-grid {
+        gap: 30px;
+    }
+
+    .footer-logo {
+        width: 220px;
+    }
+
+    .footer-tagline {
+        font-size: 20px;
     }
 
 }
@@ -1106,6 +1218,56 @@ button {
         min-height: auto;
         margin-bottom: 15px;
     }
+
+    /* Footer */
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px;
+        padding-bottom: 35px;
+    }
+
+    .footer-logo {
+        width: 450px;
+    }
+
+    /* Footer Tagline */
+    .footer-tagline {
+        font-size: 20px;
+    }
+
+    /* Footer Headings */
+    .footer-navigation h2,
+    .footer-contact h2 {
+        font-size: 25px;
+    }
+
+    /* Footer Lists */
+    .footer-navigation ul,
+    .footer-contact ul {
+        font-size: 14px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        gap: 15px;
+        text-align: left;
+    }
+
+    .footer-bottom>a {
+        justify-self: end;
+        text-align: right;
+    }
+
+    .footer-bottom>p:last-child {
+        grid-column: 1 / -1;
+        text-align: center;
+    }
 }
 
 @media (max-width: 460px) {
@@ -1235,6 +1397,23 @@ button {
         font-size: 14px;
     }
 
+    /* Footer Headings */
+    .footer-navigation h2,
+    .footer-contact h2 {
+        font-size: 22px;
+    }
+
+    /* Footer Lists */
+    .footer-navigation ul,
+    .footer-contact ul {
+        font-size: 11px;
+    }
+
+    /* Footer Bottom */
+    .footer-bottom {
+        font-size: 10px;
+    }
+
 }
 
 /* Reduced Motion */
@@ -1247,6 +1426,12 @@ button {
     .navigation-links a,
     .header-cta,
     .hero-btn {
+        transition: none;
+    }
+
+    .footer-navigation a,
+    .footer-contact a,
+    .footer-bottom a {
         transition: none;
     }
 }
